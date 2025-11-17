@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain
+langchain_ollama
+langchain_openai
+pandas 
+python-multipart
+sqlalchemy 
+aiosqlite
+langchain-community
